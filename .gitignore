@@ -1,0 +1,16 @@
+# Maxfiy sozlamalar va mahalliy fayllar
+config/config.local.php
+.env
+.env.*
+!.env.example
+
+# Foydalanuvchi yuklagan rasmlar (bo'sh papka saqlanadi)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# Ishchi va vaqtinchalik fayllar
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
